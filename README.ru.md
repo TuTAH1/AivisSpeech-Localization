@@ -1,6 +1,6 @@
 # AivisSpeech
 
-[![日本語](https://flagcdn.io/4x3/48/jp.png)](README.md)
+[![日本語](https://flagcdn.io/4x3/32/jp.png)](README.md)
 [![Русский](https://flagcdn.io/4x3/48/ru.png)](README.ru.md)
 [![English](https://flagcdn.io/4x3/32/us.png)](README.en.md)
 
